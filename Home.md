@@ -10,10 +10,15 @@
 
 ## Installation
 Copy [kamailio ](https://github.com/arheops/kamailio_redirect_simple/tree/main/kamailio)folder from the repo to /etc/kamailio/
+
 Edit file /etc/kamailio/local_ips.cfg for server IPs and destination gateway
+
 Edit file /etc/kamailio/dispatcher.list for the list of source servers.
+
 Copy [etc/firewall.sh](https://github.com/arheops/kamailio_redirect_simple/blob/main/etc/firewall.sh) to /etc/ folder
+
 Change control IPs inside, not forget IP you are using now to access server, run it 
+
 `chmod a+x /etc/firewall.sh`
 `/etc/firewall.sh`
 
