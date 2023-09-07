@@ -58,6 +58,8 @@ Check gates are reachable(after few seconds)
 
 `kamctl dispatcher dump`
 
+## Load consideration
 
+You can check load in DO console when clicking on server. Normaly Kamailio take low CPU. But if your droplet is shared CPU one, recommended do upgrade of droplest size if you reached 50% of CPU(90% for dedicated CPU droplets) at least once during the day.
 
 
