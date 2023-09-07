@@ -9,16 +9,21 @@
 * Linux shell experience.
 
 ## Installation
+Copy [kamailio ](https://github.com/arheops/kamailio_redirect_simple/tree/main/kamailio)folder from the repo to /etc/kamailio/
+Edit file /etc/kamailio/local_ips.cfg for server IPs and destination gateway
+Edit file /etc/kamailio/dispatcher.list for the list of source servers.
+Copy [etc/firewall.sh](https://github.com/arheops/kamailio_redirect_simple/blob/main/etc/firewall.sh) to /etc/ folder
+Change control IPs inside, not forget IP you are using now to access server, run it 
+`chmod a+x /etc/firewall.sh`
+`/etc/firewall.sh`
+
 Issue this command via console on the server
 
-apt-get update -y && apt-get upgrade -y
-apt-get install kamailio kamailio-outbound-modules rsync screen  -y
+`apt-get update -y && apt-get upgrade -y`
+`apt-get install kamailio kamailio-outbound-modules rsync screen  -y`
 
-Copy kamailio folder to /etc/kamailio/
+Add content of [crontab file](https://github.com/arheops/kamailio_redirect_simple/blob/main/crontab.txt) to crontab via crontab -e
 
-/etc/firewall.sh
-
-echo "set mouse=r">/root/.vimrc
 
 
 
