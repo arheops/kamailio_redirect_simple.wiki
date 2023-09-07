@@ -9,8 +9,12 @@
 * Linux shell experience.
 
 ## Installation
+Issue this command via console on the server
+
 apt-get update -y && apt-get upgrade -y
 apt-get install kamailio kamailio-outbound-modules rsync screen  -y
+
+Copy kamailio folder to /etc/kamailio/
 
 /etc/firewall.sh
 
