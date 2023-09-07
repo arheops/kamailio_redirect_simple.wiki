@@ -1,5 +1,6 @@
 
-##Install
+## Install
+
 https://www.digitalocean.com/community/tutorials/how-to-create-a-high-availability-setup-with-heartbeat-and-reserved-ips-on-ubuntu-16-04
 
 `apt-get install python3-requests heartbeat -y`
@@ -29,7 +30,7 @@ Do on both
 `systemctl start heartbeat`
 
 
-For check status
+## For check status
 
 cl_status nodestatus sf2.out.sipnex.ca
 
