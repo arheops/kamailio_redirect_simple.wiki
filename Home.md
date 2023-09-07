@@ -20,11 +20,13 @@ Copy [etc/firewall.sh](https://github.com/arheops/kamailio_redirect_simple/blob/
 Change control IPs inside, not forget IP you are using now to access server, run it 
 
 `chmod a+x /etc/firewall.sh`
+
 `/etc/firewall.sh`
 
 Issue this command via console on the server
 
 `apt-get update -y && apt-get upgrade -y`
+
 `apt-get install kamailio kamailio-outbound-modules rsync screen  -y`
 
 Add content of [crontab file](https://github.com/arheops/kamailio_redirect_simple/blob/main/crontab.txt) to crontab via crontab -e
