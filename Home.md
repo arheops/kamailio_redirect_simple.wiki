@@ -1,5 +1,6 @@
 # Kamailio simple redirect server(stateless)
-
+# Features
+[Features-of-this-config](https://github.com/arheops/kamailio_redirect_simple/wiki/Features-of-this-config)
 # Installation instructions
 ## Pre-requests
 
