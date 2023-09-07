@@ -6,7 +6,7 @@
 * Digital Ocean server. Minimal DO droplet server recommended for start. You can upgrade in the future if needed
 * Debian GNU/Linux 11 (bullseye)
 * Attached reserved IP https://cloud.digitalocean.com/networking/reserved_ips
-* Linux shell experience.
+* Linux shell experience. File editor experience under Linux.
 
 ## Installation
 Copy [kamailio ](https://github.com/arheops/kamailio_redirect_simple/tree/main/kamailio)folder from the repo to /etc/kamailio/
