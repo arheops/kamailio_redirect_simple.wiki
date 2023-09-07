@@ -32,8 +32,31 @@ Issue this command via console on the server
 
 Add content of [crontab file](https://github.com/arheops/kamailio_redirect_simple/blob/main/crontab.txt) to crontab via crontab -e
 
+Add kamailio to be running on boot and run it:
+
+`systemctl enable kamailio`
+
+`systemctl start kamailio`
+
+`systemctl status kamailio`
 
 
+# Howto
+
+## Reload gates
+
+Edit file  /etc/kamailio/dispatcher.list
+
+Restart firewall
+
+`/etc/firewall.sh`
+
+Reload dispatcher  
+`kamctl dispatcher reload`
+
+Check gates are reachable(after few seconds)
+
+`kamctl dispatcher dump`
 
 
 
